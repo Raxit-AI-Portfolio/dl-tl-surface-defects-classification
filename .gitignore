@@ -1,0 +1,15 @@
+# Notebook and Python tooling
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local working files (not part of the project)
+docs/
+*.backup*.ipynb
+prep.html
+raw.docx
+make_docx.py
+
+# Experiment tracking and secrets
+mlruns/
+.env
