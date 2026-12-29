@@ -2,6 +2,12 @@
 
 Classifying six types of steel surface defects (crazing, inclusion, patches, pitted surface, rolled-in scale, scratches) with a frozen, ImageNet-pretrained **MobileNetV2** and a small trained classification head. The work is one self-contained notebook plus a written report; experiments are tracked and the final model is registered with MLflow on DagsHub.
 
+## Demo video
+
+A 10-minute walkthrough of the dataset, the model and the results. Click the image to watch it on YouTube.
+
+[![Watch the demo on YouTube](https://img.youtube.com/vi/pHYQtm1EFlE/maxresdefault.jpg)](https://youtu.be/pHYQtm1EFlE)
+
 ## Key results
 
 | Item | Value |

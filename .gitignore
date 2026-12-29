@@ -9,6 +9,7 @@ docs/
 prep.html
 raw.docx
 make_docx.py
+*.mp4
 
 # Experiment tracking and secrets
 mlruns/
